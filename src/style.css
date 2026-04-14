@@ -2,75 +2,117 @@
   box-sizing: border-box;
   padding: 0;
   margin: 0;
-
-
-
 }
 
-:root {
+body {
   font-family: Arial, sans-serif;
-  line-height: 2;
-  font-weight: 400;
-  color: #213547;
   background-color: #f0f7f4;
-
+  color: #213547;
 }
 
+
+
+.barre-recherche {
+  display: flex;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.barre-recherche input {
+  width: 100%;
+  max-width: 500px;
+  padding: 0.7rem 1.2rem;
+  font-size: 1rem;
+  border: 2px solid #c8e6d8;
+  border-radius: 8px;
+  outline: none;
+}
+
+.barre-recherche input:focus {
+  border-color: #299b6c;
+}
 
 
 #app {
-
   max-width: 1200px;
-  margin: auto;
-  padding: 2rem;
+  margin: 0 auto;
+  padding: 0 2rem 2rem;
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
-  gap: 2rem;
-
-
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
 }
-
-
-h1 {
-  margin: 0 0 0.5rem;
-  font-size: 1rem;
-  color: #299b6c;
-}
-
 
 
 
 .carte {
-
   background: white;
-  padding: 1.8rem;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
-  border-radius: 20px;
-  border-color: #1a6b4a;
-  border-width: 2px;
-  border-style: solid;
-
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 2px solid #c8e6d8;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
 }
 
-.btn {
-
-  color: white;
-  padding: 0.5rem 1rem;
-  cursor: pointer;
+.carte h2 {
   font-size: 1rem;
-  margin-top: auto;
-  background: #4cb88b;
-  border: none;
-  border-radius: 20px;
-
+  color: #299b6c;
+  margin-bottom: 0.4rem;
 }
 
-.btn:hover {
-  background: #3a8c6e;
-  cursor: pointer;
+.carte-liste {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+
+.carte-liste li {
+  font-size: 0.88rem;
+  color: #555;
+  line-height: 1.8;
+}
+
+.carte .description {
+  font-size: 0.9rem;
+  color: #444;
+  line-height: 1.6;
+  margin-bottom: 0.8rem;
 }
 
 .cachee {
-
   display: none;
+}
+
+.btn {
+  background-color: #4cb88b;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.btn:hover {
+  background-color: #299b6c;
+}
+
+
+.zone-bouton {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.btn-charger {
+  background-color: white;
+  color: #299b6c;
+  border: 2px solid #299b6c;
+  padding: 0.6rem 2rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+}
+
+.btn-charger:hover {
+  background-color: #299b6c;
+  color: white;
 }
